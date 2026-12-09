@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.2",
-    "versionCode":  402,
-    "size":  27219665,
-    "sha256":  "fc7aba44f952ce76c656ebb2f805c611c2ab3807f0efe00442d9ffd291640492",
-    "url":  "https://github.com/venkateshTakumi/tms-mobile-releases/releases/download/v0.4.2/TMS_Mobile-0.4.2.apk",
-    "notes":  "Cluster straight from the VCU frames through the VCU Bench\u0027s ESP32 adapter (Wi-Fi or Bluetooth).",
+    "version":  "0.4.3",
+    "versionCode":  403,
+    "size":  27223761,
+    "sha256":  "1b18d1417ee268da9d452b3d366620365fd77f89f556be583af8439d0386581c",
+    "url":  "https://github.com/venkateshTakumi/tms-mobile-releases/releases/download/v0.4.3/TMS_Mobile-0.4.3.apk",
+    "notes":  "Bluetooth: Search for adapters now lists the PC paired with the phone (VCU Bench over Bluetooth).",
     "published":  "2026-12-09"
 }

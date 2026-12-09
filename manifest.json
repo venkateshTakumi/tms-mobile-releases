@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.0",
-    "versionCode":  400,
-    "size":  27207377,
-    "sha256":  "5bdcff97ee5da276501d92d6a509d1ad4f2b9fd896a406cf3e3c76b1c998057e",
-    "url":  "https://github.com/venkateshTakumi/tms-mobile-releases/releases/download/v0.4.0/TMS_Mobile-0.4.0.apk",
-    "notes":  "Traffic on the route, faster-route suggestions, turn-by-turn directions with voice",
-    "published":  "2026-12-08"
+    "version":  "0.4.1",
+    "versionCode":  401,
+    "size":  27215569,
+    "sha256":  "7a48bb87356ca29b3a15c1b1aaa63d68fa07bbaca42c67fd3de0380f7b671565",
+    "url":  "https://github.com/venkateshTakumi/tms-mobile-releases/releases/download/v0.4.1/TMS_Mobile-0.4.1.apk",
+    "notes":  "Cluster: indicators, head lamps, hazard, stand, cruise and charging from the VCU Bench; new stand symbol",
+    "published":  "2026-12-09"
 }

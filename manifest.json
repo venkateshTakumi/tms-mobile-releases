@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.3",
-    "versionCode":  403,
-    "size":  27223761,
-    "sha256":  "1b18d1417ee268da9d452b3d366620365fd77f89f556be583af8439d0386581c",
-    "url":  "https://github.com/venkateshTakumi/tms-mobile-releases/releases/download/v0.4.3/TMS_Mobile-0.4.3.apk",
-    "notes":  "Bluetooth: Search for adapters now lists the PC paired with the phone (VCU Bench over Bluetooth).",
-    "published":  "2026-12-09"
+    "version":  "0.4.4",
+    "versionCode":  404,
+    "size":  27227857,
+    "sha256":  "23f6f4327ed604d197443a24af63aa629f342276ac82f5cb9b2569db4f1799a3",
+    "url":  "https://github.com/venkateshTakumi/tms-mobile-releases/releases/download/v0.4.4/TMS_Mobile-0.4.4.apk",
+    "notes":  "Bluetooth: only adapters and PCs that answer right now are listed; works with the VCU Bench\u0027s built-in Bluetooth (no COM port).",
+    "published":  "2026-12-10"
 }

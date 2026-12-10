@@ -1,9 +1,9 @@
 {
-    "version":  "0.4.5",
-    "versionCode":  405,
+    "version":  "0.4.6",
+    "versionCode":  406,
     "size":  27248337,
-    "sha256":  "b813b17d937150038ebf48b4beec999144613699746bf41da368f317e2c03853",
-    "url":  "https://github.com/venkateshTakumi/tms-mobile-releases/releases/download/v0.4.5/TMS_Mobile-0.4.5.apk",
-    "notes":  "Adapter search: finds the VCU Bench and the ESP32 adapter over Bluetooth (paired PC checked before the Bluetooth search) and over Wi-Fi (also on the ESP32\u0027s own Wi-Fi while mobile data is on). Says when Bluetooth is off, the Bluetooth permission is missing or the phone is not on Wi-Fi.",
+    "sha256":  "28ab050f476d6b05d31209706518c359d4b2e3fcb2e7b5653b45d983d9892fde",
+    "url":  "https://github.com/venkateshTakumi/tms-mobile-releases/releases/download/v0.4.6/TMS_Mobile-0.4.6.apk",
+    "notes":  "Bluetooth search lists only TMS adapters and the paired PC with the VCU Bench, not every device nearby.",
     "published":  "2026-12-10"
 }
